@@ -18,9 +18,6 @@ https://github.com/user-attachments/assets/d5882d13-cb66-4bd1-8299-a96f95fc33f0
 - São três arenas: Campo do Consumo Consciente (fácil), Jardim da Energia Verde (médio) e Arena Azul da Energia Limpa (difícil).
 - O combate é posicional: cada carta ataca a carta à sua frente ou, se não houver carta, atinge direto a vida do oponente.
 
-Painel de regras do jogo:
-
-![Painel de regras: ataque, defesa, energia e a diferença entre as cartas do Bem e do Mal](Assets/FUNDO%20REMOVIDO.png)
 
 ## Como funciona
 
